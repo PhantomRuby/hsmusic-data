@@ -3988,8 +3988,6 @@ Artist: Dana Smart
 ---
 Artist: Dana Straten
 ---
-Artist: Danganronpa
----
 Artist: Danger Mouse
 ---
 Artist: Dangerkids
@@ -4059,8 +4057,6 @@ Dead URLs:
 - https://twitter.com/recentlydanny
 - https://linktr.ee/dannycragg
 ---
-Artist: Danny Phantom
----
 Artist: Danny Wolf
 ---
 Artist: Dante Basco
@@ -4088,8 +4084,6 @@ URLs:
 Artist: Daria
 ---
 Artist: DarkAlligator
----
-Artist: Darkest Dungeon
 ---
 Artist: DarkHakao
 Aliases:
@@ -4774,8 +4768,6 @@ Artist: Donkey Kong
 Artist: Donomon
 URLs:
 - https://donomon.tumblr.com/
----
-Artist: DonPachi
 ---
 Artist: Don't Hug Me I'm Scared
 ---
@@ -6130,6 +6122,8 @@ URLs:
 - https://www.youtube.com/c/funkmclovin
 - https://twitter.com/BigFunkyJ
 ---
+Artist: funnyusername
+---
 Artist: Furries in a Blender
 Context Notes: |-
     Alias of [[artist:msx]].
@@ -6419,8 +6413,6 @@ URLs:
 - https://twitter.com/SaiyaGina
 - https://ginilla.tumblr.com/
 - http://ginachacon.daportfolio.com/
----
-Artist: Ginga Force
 ---
 Artist: Ginnie Sea
 ---
@@ -7258,6 +7250,10 @@ Artist: Homestuck
 Credit Artworks As From Artist: true
 Context Notes: |-
     For crediting visual elements that are lifted directly from Homestuck, MS Paint Adventures, or related official media. Most notably, the track art for many official Homestuck songs are simply screenshots of the comic.
+---
+Artist: homestuckReplay
+URLs:
+- https://homestuckreplay.com/
 ---
 Artist: HONE
 URLs:
@@ -9009,8 +9005,6 @@ URLs:
 ---
 Artist: Kero Kero Bonito
 ---
-Artist: Ketsui -Kizuna Jigoku Tachi-
----
 Artist: Kett
 Aliases:
 - TeaKettleJ
@@ -9734,8 +9728,6 @@ Artist: Leslie Hung
 URLs:
 - https://twitter.com/lesliehung
 ---
-Artist: Lethal League Blaze
----
 Artist: lethargicTrickster
 URLs:
 - https://lethargictrickster.tumblr.com/
@@ -9931,8 +9923,6 @@ Artist: The Little Mermaid
 Artist: Little Richard
 ---
 Artist: Little Willie John
----
-Artist: Live A Live
 ---
 Artist: Liz Fish
 URLs:
@@ -12204,6 +12194,8 @@ Artist: Nobuo Uematsu
 Artist: Nobuyoshi Kohama
 ---
 Artist: Nobuyoshi Sano
+Aliases:
+- sanodg
 ---
 Artist: Nobuyoshi Suzuki
 ---
@@ -12558,8 +12550,6 @@ Artist: Ollie
 URLs:
 - https://caledfwelsh.tumblr.com/
 - https://soundcloud.com/caled-fwelsh
----
-Artist: Ollie King
 ---
 Artist: Olschu
 URLs:
@@ -13694,7 +13684,7 @@ Dead URLs:
 - http://katsplanet.deviantart.com/
   # via https://mspabooru.com/index.php?page=post&s=view&id=53547
 ---
-Artist: Rachel Locklin
+Artist: Rachel Rocklin
 Aliases:
 - halftruth
 - softowl
@@ -14267,8 +14257,6 @@ Artist: Rick Derringer
 Artist: Ricky Wellman
 ---
 Artist: Ride
----
-Artist: Ridge Racer
 ---
 Artist: Ridiculon
 ---
@@ -14905,9 +14893,7 @@ URLs:
 - https://sangcoon.tumblr.com/
 - https://www.deviantart.com/bloodredbites
 ---
-Artist: Sanjyuro Kashiwazaki
----
-Artist: sanodg
+Artist: Sanjyuro Kashiwazaki 
 ---
 Artist: Santana
 ---
@@ -17173,8 +17159,6 @@ URLs:
 Artist: TheifofTruth
 Aliases:
 - ThiefofTruth
----
-Artist: Theme Hospital
 ---
 Artist: theMfish
 URLs:
